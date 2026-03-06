@@ -1,0 +1,132 @@
+:root{
+  --bg: #0b1220;
+  --card: rgba(255,255,255,.06);
+  --card2: rgba(255,255,255,.08);
+  --border: rgba(255,255,255,.12);
+  --text: rgba(255,255,255,.86);
+  --muted: rgba(255,255,255,.62);
+  --shadow: 0 18px 60px rgba(0,0,0,.35);
+  --radius: 18px;
+}
+
+html, body { height: 100%; }
+body{
+  background:
+    radial-gradient(900px 600px at 10% 10%, rgba(13,110,253,.22), transparent 55%),
+    radial-gradient(900px 600px at 90% 10%, rgba(25,135,84,.18), transparent 55%),
+    radial-gradient(900px 700px at 40% 90%, rgba(220,53,69,.14), transparent 60%),
+    var(--bg);
+  color: var(--text);
+}
+
+a { text-decoration: none; }
+.text-muted-2 { color: var(--muted) !important; }
+
+.navbar-glass{
+  background: rgba(10,14,26,.55);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(10px);
+}
+
+.glass{
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.glass-2{
+  background: var(--card2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.btn-soft{
+  background: rgba(13,110,253,.18);
+  border: 1px solid rgba(13,110,253,.35);
+  color: #dbe7ff;
+}
+.btn-soft:hover{
+  background: rgba(13,110,253,.28);
+  border-color: rgba(13,110,253,.55);
+  color: #fff;
+}
+
+.badge-soft{
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.14);
+  color: rgba(255,255,255,.78);
+}
+
+.kpi{
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+}
+
+.form-control, .form-select{
+  background: rgba(255,255,255,.06) !important;
+  border: 1px solid rgba(255,255,255,.14) !important;
+  color: rgba(255,255,255,.86) !important;
+}
+.form-control::placeholder{ color: rgba(255,255,255,.45); }
+.form-control:focus, .form-select:focus{
+  border-color: rgba(13,110,253,.55) !important;
+  box-shadow: 0 0 0 .25rem rgba(13,110,253,.18) !important;
+}
+
+.table{
+  color: rgba(255,255,255,.86);
+}
+.table thead th{
+  color: rgba(255,255,255,.62);
+  border-color: rgba(255,255,255,.14);
+}
+.table td, .table th{
+  border-color: rgba(255,255,255,.10) !important;
+}
+
+.progress{
+  background: rgba(255,255,255,.08);
+}
+
+.sidebar{
+  position: sticky;
+  top: 88px;
+}
+.sidebar a{
+  display: block;
+  padding: 10px 12px;
+  border-radius: 12px;
+  color: rgba(255,255,255,.78);
+}
+.sidebar a:hover{
+  background: rgba(255,255,255,.06);
+  color: #fff;
+}
+.sidebar a.active{
+  background: rgba(13,110,253,.18);
+  border: 1px solid rgba(13,110,253,.35);
+  color: #fff;
+}
+
+.upload-drop{
+  border: 1px dashed rgba(255,255,255,.28);
+  border-radius: 18px;
+  padding: 22px;
+  background: rgba(255,255,255,.04);
+}
+.upload-drop:hover{
+  background: rgba(255,255,255,.06);
+}
+
+.footer{
+  border-top: 1px solid rgba(255,255,255,.10);
+  color: rgba(255,255,255,.58);
+}
+
+.small-note{
+  font-size: .92rem;
+  color: rgba(255,255,255,.62);
+}
